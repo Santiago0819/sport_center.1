@@ -1,0 +1,6 @@
+id;nombre;email;telefono;cargo;salario
+1;john f;john.updated@example.com;3194912382;Jefe;4.500.000
+2;Maria Lopez;ml@example.com;3100000001;ENTRENADOR;2.500.000
+3;Jhon lopez;john.doe@example.com;3201282316;Asistente;3.000.000
+4;Sergio rodriguez;Sergi08@example.com;3213213943;Limpiador;1.000.000
+5;Sergio Alzate;Sergi08.al@example.com;3274017236;Limpiador;1.000.000

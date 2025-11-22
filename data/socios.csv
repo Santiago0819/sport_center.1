@@ -1,0 +1,4 @@
+id;nombre;email;telefono;nivelMembresia;maxEquiposPrestamo
+1;Juan Perez;jp@example.com;3000000000;GOLD;3
+2;Ana Gomez;ag@example.com;3000000001;SILVER;3
+3;Luis Diaz;ld@example.com;3000000002;Platino;3
